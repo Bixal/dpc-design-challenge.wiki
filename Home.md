@@ -1,0 +1,5 @@
+* [Challenge page](https://www.freelancer.com/contest/1989803?w=f&ngsw-bypass=) (public)
+* [Challenge page](https://www.freelancer.com/contest/Data-Privacy-Certification-DPC-UIUX-Design-Challenge-1989803) (authenticated)
+* [Miro](https://miro.com/app/board/o9J_ltTDtmY=/)
+* [FlowMapp](https://app.flowmapp.com/projects/236611/sitemap/)
+* [Figma](https://www.figma.com/file/i0cni6eyOgCUHEm1eHcXWN/Data-Privacy-Certification-(DPC)---Design-Challenge?node-id=0%3A1)
